@@ -1,0 +1,18 @@
+# Python Port Scanner — Dependencies
+#
+# This project uses ONLY the Python standard library.
+# No pip install is required.
+#
+# Required modules (built-in):
+#   - socket      → TCP connections
+#   - threading   → Multi-threaded scanning
+#   - tkinter     → GUI (included with most Python installers)
+#   - ipaddress   → IP validation
+#   - csv         → CSV export
+#
+# Python version: 3.8+
+#
+# Linux users: if Tkinter is missing, install it:
+#   Ubuntu/Debian:  sudo apt install python3-tk
+#   Fedora:         sudo dnf install python3-tkinter
+#   Arch:           sudo pacman -S tk

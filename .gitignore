@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------------------
+# Python Port Scanner — .gitignore
+# ---------------------------------------------------------------------------
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Exported scan reports (user-generated)
+exports/
+*.scan.txt
+*.scan.csv
+scan_report_*.txt
+scan_report_*.csv
+
+# Logs & local config
+*.log
+.env
+.env.*
+!.env.example
+
+# Jupyter (if used for experiments)
+.ipynb_checkpoints/
